@@ -1,8 +1,8 @@
-Welcome to the Hacman user manual
+# Hacman User Manual
 
 Hacman is a "coding" game designed to introduced the user to the simplest concepts of programming and the agony it brings.
 
-#  Index
+##  Index
 1. Useful Terms
 2. Compilation
 3. Game play

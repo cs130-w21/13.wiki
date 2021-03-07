@@ -7,7 +7,6 @@ Hacman is a "coding" game designed to introduced the user to the simplest concep
 2. Compilation
 3. Rules
 4. Game play
-5. Game setup
 
 ## 1. Useful Terms
 Here's some terms which can be helpful:

@@ -8,7 +8,7 @@ Hacman is a "coding" game designed to introduced the user to the simplest concep
 3. Game play
 4. Rules
 
-## 1. Useful Terms
+## Useful Terms
 Here's some terms which can be helpful:
 01. Robot:            A robot on the map that is programed  by the player.
 02. Code Blocks:      Drag able blocks of code which the player will use to program their robot.

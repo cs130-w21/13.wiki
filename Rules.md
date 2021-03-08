@@ -32,10 +32,10 @@
             4.3.3: Movement Boost:  For the next 10 movements cost of movement will be 0
 
 ### 5. Turn Rules:
-        5.1: Time limit:  Each turn the coding phase will have a 30 seconds time limit
+        5.1: Time limit:  Each turn the coding phase will have a 60 seconds time limit
         5.2: Ending turn: When the player finished programing the robot they can submit their code
         5.3: Submitting:  The player can submit their code before the time limit or whatever is in the coding panel will get submitted automatically.
-        5.4: Turn limit:  There is an X turn limit on the game.
+        5.4: Turn limit:  There is an 10 turn limit on the game.
 
 ### 6. Point Rules:
         6.1: Gathering:       The players will get points by mining the points
@@ -44,5 +44,5 @@
 ### 7. Winning and loosing:
         7.1 Winning:
             7.1.1: Turn limit reached:  The player with the higher score at when the turn limit is reached will win
-            7.1.2: Point limit reached: The player who gets to the point limit X will win
+            7.1.2: Point limit reached: The player who gets to the point limit 100 will win
         7.2 Losing: If you don't win you'll lose :)

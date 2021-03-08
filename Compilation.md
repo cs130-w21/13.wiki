@@ -12,6 +12,8 @@ Now, you can open the project in Unity by selecting it in the Unity Hub menu.
 One you have opened the project in Unity, you should see the project files open in your Unity editor.
 
 To compile, select File -> Build Settings, select Scenes/OpenScene and Game, choose 'PC, Mac, & Linux Standalone' as your build platform, then press Build.
+![](https://github.com/cs130-w21/13/blob/6a457d6a1b24c1c835b8f806680a6eea528710d6/docs/screenshots/compiling.png)
+
 
 Note: You can also find a compiled version of the game on the repo.
 

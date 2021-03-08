@@ -11,7 +11,9 @@ Now, you can open the project in Unity by selecting it in the Unity Hub menu.
 
 One you have opened the project in Unity, you should see the project files open in your Unity editor.
 
-To compile, select File -> Build Settings, select Scenes/MarkWorkspace, choose 'PC, Mac, & Linux Standalone' as your build platform, then press Build.
+To compile, select File -> Build Settings, select Scenes/OpenScene and Game, choose 'PC, Mac, & Linux Standalone' as your build platform, then press Build.
+
+Note: You can also find a compiled version of the game on the repo.
 
 # Client Side communication Setup
 ## How to start up this server

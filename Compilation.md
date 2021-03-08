@@ -17,7 +17,7 @@ To compile, select File -> Build Settings, select Scenes/MarkWorkspace, choose '
 ## How to start up this server
 cd server ==> make sure that path ends with 13\server, or 13/server on UNIX npm install npm run watch-node
 
-### Multiplayer Development Instructions
+# Multiplayer Development Instructions
     In Unity, use ParallelSync to run two different clients with Debug at once
         If confused what it does, watch 4 minute video, https://www.youtube.com/watch?v=9r-hwXPJIMo&ab_channel=JasonWeimann, to understand
         On top bar in Unity, go to ParallelSync > Clones Manager > Add new clone > Open in New Editor

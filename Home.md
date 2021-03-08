@@ -22,6 +22,9 @@ Here's some terms which can be helpful:
 07. Mining Block:     Code block that will allow for mining a rocks.
 08. Loop Block:       Code block that will allow for loops in the code.
 09. Power Ups/Downs:  Chests around the board that will give special abilities.
+
+![](https://github.com/cs130-w21/13/blob/6a457d6a1b24c1c835b8f806680a6eea528710d6/client/CS130_Team13/Assets/Sprites/chest.png)
+
 10. Board:            A YxY board which is randomly populated by rocks, power ups/downs, and points.
 11. Turn:             A turn consists of the coding phase and execution phase.
 12. Coding Phase;     In coding phase the player will program the robot.

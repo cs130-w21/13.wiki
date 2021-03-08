@@ -14,6 +14,7 @@ will drag the coding blocks to the coding panel and create their code, but the p
 robot the player is programing has a certain amount of energy and if an action requires more energy than robots energy the program will fail.
 Other than the energy limits the players need to keep an eye on the turn timer since when the timer runs out the program in the coding panel
 will be submitted.
+![](https://github.com/cs130-w21/13/blob/6a457d6a1b24c1c835b8f806680a6eea528710d6/docs/screenshots/board.png)
 ## Execution Phase
 After the "Coding Phase" comes the "Execution Phase". In the "Execution Phase" the players will be able to see movements of robots on the board. 
 At the end of the "Execution Phase" the players will be sent back to the "Coding Phase" to program the robots for the

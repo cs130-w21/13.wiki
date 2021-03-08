@@ -27,9 +27,9 @@
         4.1: The power  Up/Downs are in chests around the map
         4.2: The power Up/Downs are pseudo random
         4.3: Power Up/Down Types:
-            4.3.1: Battery Pack:  Gives the player 50 energy
-            4.3.2: Mining Boost:      For the next 10 movements cost of mining will be 0
-            4.3.3: Movement Boost:       For the next 10 movements cost of movement will be 0
+            4.3.1: Battery Pack:    Gives the player 50 energy
+            4.3.2: Mining Boost:    For the next 10 movements cost of mining will be 0
+            4.3.3: Movement Boost:  For the next 10 movements cost of movement will be 0
 
 ### 5. Turn Rules:
         5.1: Time limit:  Each turn the coding phase will have a 30 seconds time limit
@@ -38,8 +38,8 @@
         5.4: Turn limit:  There is an X turn limit on the game.
 
 ### 6. Point Rules:
-        6.1: Gathering:       The players will get points by moving their robot onto the tiles with points
-        6.2: Types of Points: There are three type of points, 1 points, 3 points, 5 points.
+        6.1: Gathering:       The players will get points by mining the points
+        6.2: Types of Points: There are three type of points, 5 points, 10 points, 20 points.
 
 ### 7. Winning and loosing:
         7.1 Winning:

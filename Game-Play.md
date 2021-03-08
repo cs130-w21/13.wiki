@@ -1,7 +1,7 @@
 ## Starting a Game
 To start the game the player will need to enter the name they want to use and press enter, then the server will find a match and gives the players
 the random seed needed to generate the map.
-![(docs/screenshots/ConnectionScreen.png)]
+
 ## Goal of the Game
 The goal of the game is to gain points while traversing a board with robots which the player programs to take certain actions each turn.
 While the robot traverses the board it can interact with other objects on the board such as rocks, points, and power up/down. The players

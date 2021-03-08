@@ -1,3 +1,0 @@
-WARNING: when debugging, I highly highly recommend stopping both Unity clients AND the server between each test. Unity networking is kind of wonky + also if you don't stop it, your computer might become super slow (running 2 Unitys) + how server is set up right now.
-
-Note: Unity clients often connect and disconnect (dw it's normal). We can live with it, or we can figure out fixes/optimizations in future.

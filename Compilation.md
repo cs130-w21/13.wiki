@@ -18,6 +18,8 @@ To compile, select File -> Build Settings, select Scenes/OpenScene and Game, cho
 Note: You can also find a compiled version of the game on the repo.
 
 # Client Side communication Setup
+Note: These are not needed to play the game anymore but to test the server on its own they will be needed..
+
 ## How to start up this server
 cd server ==> make sure that path ends with 13\server, or 13/server on UNIX npm install npm run watch-node
 

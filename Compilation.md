@@ -15,16 +15,14 @@ To compile, select File -> Build Settings, select Scenes/MarkWorkspace, choose '
 
 # Client Side communication Setup
 ## How to start up this server
-
 cd server ==> make sure that path ends with 13\server, or 13/server on UNIX npm install npm run watch-node
-## Multiplayer Development Instructions
 
+## Multiplayer Development Instructions
     In Unity, use ParallelSync to run two different clients with Debug at once
         If confused what it does, watch 4 minute video, https://www.youtube.com/watch?v=9r-hwXPJIMo&ab_channel=JasonWeimann, to understand
         On top bar in Unity, go to ParallelSync > Clones Manager > Add new clone > Open in New Editor
 
 ## Server prep
-
     Run npm install
     Run npm run watch-node everytime you want to reset the game (will be changed in future)
         In VSCode, you can have a terminal as part of the screen so that you don't have to have a thousand tabs
@@ -34,11 +32,9 @@ cd server ==> make sure that path ends with 13\server, or 13/server on UNIX npm 
         (or add new ts files and import them in the index.ts file!)
 
 ## Client Prep
-
     Checkout Asset/Scripts/RemoteController script for client socket info (and change if you'd like)
     Run scene "Sockets" in both Unity's and check out Console for debug info
         Currently, RemoteController.cs is attached to the RemoteController GameObject
 
 ## Run Tests
-
     From 13\server, run npm test.

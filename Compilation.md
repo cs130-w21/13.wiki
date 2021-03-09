@@ -1,7 +1,10 @@
 # Client Compilation
 Prebuilt versions are located here:
+
 Windows: https://github.com/cs130-w21/13/tree/master/client/Builds/Windows
+
 Mac: https://github.com/cs130-w21/13/tree/master/client/Builds/Mac.app/Contents
+
 
 The client is written in Unity, a game engine which simplifies many actions in our game such as managing sprites on a screen and animating objects. While this proved useful for our project, it also makes compilation a very manual process, because Unity's CI/CD pipeline is a paid service and we are using the free version of the software. 
 
